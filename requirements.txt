@@ -1,0 +1,6 @@
+numpy
+scipy
+opencv-contrib-python   # cv2.saliency + FaceDetectorYN
+faster-whisper          # speech-to-text (recommended)
+# whisperx              # optional: better word alignment + speaker diarization (needs HF_TOKEN)
+# yt-dlp                # optional: download from URLs you have rights to use

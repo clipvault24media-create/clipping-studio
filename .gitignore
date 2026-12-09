@@ -1,0 +1,12 @@
+# media and per-project output stay out of the repo
+source/*
+projects/*
+exports/*/*
+metadata/*
+transcription/*
+logs/*
+assets/models/*
+assets/music/*
+!**/.gitkeep
+__pycache__/
+*.pyc

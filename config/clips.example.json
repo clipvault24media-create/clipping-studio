@@ -1,0 +1,49 @@
+{
+  "project": "20261126_selftest",
+  "selection_notes": "Synthetic self-test source (75 s); three clips exercise tracking, split-screen and gaming layouts.",
+  "strongest_reason": "Complete setup-to-payoff arc with a clear hook and an unexpected ending.",
+  "limitations": ["Self-test with synthetic audio; transcript imported from SRT."],
+  "clips": [
+    {
+      "id": 1, "slug": "best_overall", "category": "Best overall moment", "topic": "Quitting with zero savings",
+      "start": 0.5, "end": 39.6, "style": "storytelling",
+      "reframe": {"mode": "auto"},
+      "hook_text": "I quit with $0 saved",
+      "highlight_words": ["nobody", "zero", "worst", "socks", "gone!"],
+      "zooms": [{"t": 3.6, "type": "punch", "dur": 1.6, "scale": 1.15},
+                {"t": 26.5, "type": "slow", "dur": 6.0, "scale": 1.12},
+                {"t": 34.8, "type": "reaction", "dur": 1.2, "scale": 1.2}],
+      "sfx": [{"t": 0.5, "name": "whoosh", "db": -18}, {"t": 38.2, "name": "pop", "db": -16}],
+      "scores": {"hook": 8, "entertainment": 7, "curiosity": 8, "emotion": 5, "retention": 7, "shareability": 7, "overall": 7.3},
+      "reason": "Strong hook, relatable risk, absurd payoff.",
+      "posting": {"youtube_title": "He quit his job with zero savings", "tiktok_caption": "the cat had other plans",
+                  "instagram_caption": "Quit with zero savings. The cat had other plans.",
+                  "hashtags": ["#podcast", "#storytime", "#entrepreneur"], "cover_text": "ZERO SAVINGS",
+                  "edit_summary": "Auto speaker tracking, dead air trimmed, 3 zooms, whoosh + pop."}
+    },
+    {
+      "id": 2, "slug": "funniest_moment", "category": "Funniest moment", "topic": "The sock-stealing cat",
+      "start": 30.4, "end": 59.4, "style": "funny",
+      "reframe": {"mode": "split", "regions": [[0.08, 0.1, 0.38, 0.75], [0.54, 0.1, 0.38, 0.75]]},
+      "highlight_words": ["socks", "funniest", "secret stash"],
+      "zooms": [], "sfx": [{"t": 40.0, "name": "boing", "db": -20}],
+      "scores": {"hook": 7, "entertainment": 8, "curiosity": 7, "emotion": 4, "retention": 7, "shareability": 7, "overall": 6.8},
+      "reason": "Reaction + escalation; split-screen keeps both faces.",
+      "posting": {"youtube_title": "His cat was stealing his socks", "tiktok_caption": "every. single. night.",
+                  "instagram_caption": "One sock. Every night. Gone.", "hashtags": ["#funny", "#cats", "#podcast"],
+                  "cover_text": "THE SOCK THIEF", "edit_summary": "Split-screen, laugh kept, boing on reaction."}
+    },
+    {
+      "id": 3, "slug": "unexpected_moment", "category": "Most unexpected moment", "topic": "Business origin",
+      "start": 55.2, "end": 74.0, "style": "high_energy",
+      "reframe": {"mode": "gaming", "gameplay": [0, 0, 1, 1], "facecam": [0.17, 0.2, 0.2, 0.45], "facecam_height": 0.3},
+      "highlight_words": ["forty", "business"], "auto_zoom": true,
+      "zooms": [], "sfx": [{"t": 64.2, "name": "impact", "db": -18}],
+      "scores": {"hook": 7, "entertainment": 6, "curiosity": 8, "emotion": 4, "retention": 7, "shareability": 6, "overall": 6.5},
+      "reason": "Unexpected twist ending.",
+      "posting": {"youtube_title": "42 socks became a business", "tiktok_caption": "turns out the cat was the CEO",
+                  "instagram_caption": "42 socks under a radiator started a business.", "hashtags": ["#smallbusiness", "#storytime"],
+                  "cover_text": "42 SOCKS", "edit_summary": "Gaming/facecam layout test, auto punch-ins."}
+    }
+  ]
+}

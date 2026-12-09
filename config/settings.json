@@ -1,0 +1,75 @@
+{
+  "export": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "preserve_source_fps_if_below": 30,
+    "video_codec": "libx264",
+    "crf": 18,
+    "preset": "veryfast",
+    "profile": "high",
+    "pix_fmt": "yuv420p",
+    "audio_codec": "aac",
+    "audio_bitrate": "192k",
+    "audio_rate": 48000,
+    "loudness_target_lufs": -14,
+    "true_peak_db": -1.0
+  },
+  "transcription": {
+    "backend_order": ["faster_whisper", "whisperx", "openai_whisper", "whisper_cpp"],
+    "model": "large-v3",
+    "fallback_model_cpu": "medium",
+    "language": null,
+    "word_timestamps": true,
+    "whisper_cpp_binary": "whisper-cli",
+    "whisper_cpp_model": "assets/models/ggml-large-v3.bin",
+    "low_confidence_threshold": 0.45
+  },
+  "editing": {
+    "word_pad_start": 0.08,
+    "word_pad_end": 0.18,
+    "max_gap_keep": 0.45,
+    "gap_trim_to": 0.18,
+    "joint_fade": 0.012,
+    "durations": {
+      "quick": [15, 35],
+      "story": [25, 50],
+      "educational": [35, 60],
+      "long_story": [60, 90]
+    }
+  },
+  "reframe": {
+    "default_mode": "auto",
+    "analysis_fps": 4,
+    "smoothing_seconds": 0.9,
+    "max_pan_speed": 0.35,
+    "dead_zone": 0.06,
+    "face_model": "assets/models/face_detection_yunet_2023mar.onnx",
+    "max_zoom": 1.35
+  },
+  "captions": {
+    "font": "Poppins",
+    "font_file": "assets/fonts/Poppins-Bold.ttf",
+    "font_size": 84,
+    "outline": 6,
+    "shadow": 3,
+    "primary": "#FFFFFF",
+    "outline_color": "#000000",
+    "highlight_colors": ["#FFE14D", "#4DFF88"],
+    "active_word_color": "#FFE14D",
+    "max_words_per_chunk": 3,
+    "max_chars_per_line": 18,
+    "max_chunk_seconds": 1.6,
+    "position_y": 0.64,
+    "pop_in": true,
+    "pop_scale": 112,
+    "uppercase": true
+  },
+  "sound": {
+    "sfx_volume_db": -14,
+    "music_volume_db": -24,
+    "duck_threshold": 0.03,
+    "duck_ratio": 8
+  },
+  "platforms": ["youtube_shorts", "tiktok", "instagram_reels"]
+}
